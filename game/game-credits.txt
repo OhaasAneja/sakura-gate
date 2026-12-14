@@ -1,0 +1,8 @@
+Sakura Buddy · The Kasauli Ride
+
+Adaptation based on the supplied Ride to Jibhi project by Book Of Trips.
+Original 3D models made with Meshy AI (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+The supplied project credits ChatGPT for its original photos and textures.
+Original game changes include the Kasauli route, solo ride, rider art, and resort reception.
+Ventus Pines exterior photo comes from the resort's official gallery: https://ventuspines.com/gallery/
+Three.js r160 is distributed under the MIT license in vendor/THREE-LICENSE.txt.
